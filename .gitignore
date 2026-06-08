@@ -1,0 +1,37 @@
+# Variables de entorno (nunca subir secretos)
+.env
+.env.*
+!.env.example
+
+# Entorno virtual Python
+.venv/
+venv/
+env/
+
+# Bytecode y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Archivos subidos por usuarios (avatars, etc.)
+uploads/**
+!uploads/.gitkeep
+!uploads/avatars/
+!uploads/avatars/.gitkeep
+
+# IDE y sistema
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,1 @@
+# 5Coin API package
